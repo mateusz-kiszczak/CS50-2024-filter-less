@@ -1,4 +1,4 @@
-# CS50 2024 - Problem Set 4 - Filter
+# CS50 2024 - Problem Set 4 - Filter (less)
 
 My implementation of the problem from the CS50's Problem Set 4 - Filter (less).
 
